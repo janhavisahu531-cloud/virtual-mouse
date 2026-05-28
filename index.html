@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Mouse</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial;
+      background:#0f0f0f;
+      color:white;
+      text-align:center;
+    }
+
+    .hero{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+    }
+
+    h1{
+      font-size:80px;
+      color:#00ffff;
+    }
+
+    p{
+      max-width:700px;
+      color:#cccccc;
+      font-size:22px;
+    }
+
+    button{
+      margin-top:20px;
+      padding:15px 30px;
+      border:none;
+      border-radius:10px;
+      background:#00ffff;
+      color:black;
+      font-size:18px;
+    }
+
+    .features{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+      padding:80px 20px;
+    }
+
+    .card{
+      width:300px;
+      background:#1b1b1b;
+      padding:30px;
+      border-radius:20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero">
+    <h1>AI Virtual Mouse</h1>
+
+    <p>
+      Control your computer using hand gestures with AI-powered computer vision.
+    </p>
+
+    <button>Project Working Successfully</button>
+  </div>
+
+  <div class="features">
+
+    <div class="card">
+      <h2>Hand Tracking</h2>
+      <p>Real-time hand landmark detection using MediaPipe.</p>
+    </div>
+
+    <div class="card">
+      <h2>Cursor Control</h2>
+      <p>Move cursor using index finger gestures.</p>
+    </div>
+
+    <div class="card">
+      <h2>Gesture Click</h2>
+      <p>Perform clicks using pinch gestures.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
